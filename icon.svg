@@ -1,18 +1,6 @@
 <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="canva-palette-body" x1="6" y1="7" x2="30" y2="30" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#27B9D2" />
-      <stop offset="0.52" stop-color="#5F83EF" />
-      <stop offset="1" stop-color="#9168DF" />
-    </linearGradient>
-    <mask id="canva-palette-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
-      <rect width="36" height="36" fill="#FFFFFF" />
-      <circle cx="16" cy="25" r="2.3" fill="#000000" />
-    </mask>
-  </defs>
-  <path d="M18 5.2C10.9 5.2 5.2 10.8 5.2 17.8C5.2 25 10.5 30.8 17.3 30.8C19.5 30.8 21.1 29.6 21.1 27.5C21.1 25.9 22.1 24.8 24.2 24.8H26.6C29.8 24.8 31.4 22.4 31.4 19.2C31.4 11.4 25.7 5.2 18 5.2Z" fill="url(#canva-palette-body)" mask="url(#canva-palette-cutout)" />
-  <circle cx="10.6" cy="14.4" r="2.1" fill="#FFD166" />
-  <circle cx="15.4" cy="10.2" r="2.1" fill="#FF8A7A" />
-  <circle cx="20.6" cy="10.2" r="2.1" fill="#7BE3C3" />
-  <circle cx="25.4" cy="14.4" r="2.1" fill="#F8F4FF" />
+  <rect x="2.5" y="2.5" width="31" height="31" rx="8" stroke="#7C8BA1" stroke-width="2"/>
+  <circle cx="12" cy="18" r="4.2" stroke="#A8B6C8" stroke-width="2"/>
+  <circle cx="24" cy="18" r="4.2" stroke="#A8B6C8" stroke-width="2"/>
+  <path d="M16.2 18H19.8" stroke="#A8B6C8" stroke-width="2" stroke-linecap="round"/>
 </svg>

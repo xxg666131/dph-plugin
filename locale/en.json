@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Canva",
-    "description": "Connect your Canva account to DeepSeek Harness through Canva MCP so the agent can list and read recent designs, create or edit editable Canva designs, and export finished files. First-time setup: open Plugins → Connectors, find Canva, and select Connect to finish browser authorization. A Canva account is required; brand templates, bulk autofill, resizing, and other capabilities depend on your Canva plan."
+    "title": "Canva Connector for DSH (Unofficial)",
+    "description": "Unofficial third-party DSH plugin: connect your Canva account to DeepSeek Harness through the official Canva MCP server so the agent can list and read recent designs, create or edit editable Canva designs, and export finished files. First-time setup: open Plugins → Connectors, find Canva, and select Connect to finish browser authorization. A Canva account is required; brand templates, bulk autofill, resizing, and other capabilities depend on your Canva plan. This plugin is not affiliated with, endorsed, or certified by Canva or DeepSeek."
   }
 }

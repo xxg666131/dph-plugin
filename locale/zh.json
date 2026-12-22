@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Canva 可画",
-    "description": "通过 Canva 可画 MCP 把 Canva 账号接入 DeepSeek Harness：让智能体查找并读取最近的设计、创建和编辑可编辑的 Canva 设计，并在需要时导出成品。首次使用请打开「插件 → 连接器」，找到 Canva 并点击「连接」完成浏览器授权。需要 Canva 账号；品牌模板、批量套版、改尺寸等能力取决于你的 Canva 套餐。"
+    "title": "Canva 可画连接器（非官方）",
+    "description": "非官方第三方 DSH 插件：通过 Canva 可画官方 MCP 把 Canva 账号接入 DeepSeek Harness，让智能体查找并读取最近的设计、创建和编辑可编辑的 Canva 设计，并在需要时导出成品。首次使用请打开「插件 → 连接器」，找到 Canva 并点击「连接」完成浏览器授权。需要 Canva 账号；品牌模板、批量套版、改尺寸等能力取决于你的 Canva 套餐。本插件与 Canva、DeepSeek 官方无关联，未获其背书或认证。"
   }
 }

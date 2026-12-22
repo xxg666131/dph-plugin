@@ -1,13 +1,14 @@
 {
   "name": "dsh-canva",
-  "version": "1.0.0",
-  "description": "Connect Canva 可画 to DeepSeek Harness through the Canva MCP server.",
+  "version": "1.0.1",
+  "description": "Unofficial DSH plugin: connect Canva 可画 to DeepSeek Harness through the Canva MCP server.",
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
     "dsh",
     "canva",
-    "mcp"
+    "mcp",
+    "unofficial"
   ],
   "type": "module",
   "exports": {
@@ -18,7 +19,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
-    "icon.svg"
+    "icon.svg",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
